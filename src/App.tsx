@@ -39,7 +39,7 @@ function InfoCard({ className, ...props }: React.HTMLProps<HTMLDivElement>) {
 
 function Links() {
   return (
-    <div className="flex flex-col">
+    <div className="flex flex-col gap-y-1">
       <a
         target="_blank"
         href="https://www.linkedin.com/in/jackson-ludwig-6795b11b5/"
