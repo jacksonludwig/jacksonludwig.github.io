@@ -4,8 +4,8 @@ import LinkedinIcon from "./assets/LinkedInicon";
 function InfoCardRow(props: { title: string; description: string }) {
   return (
     <div className="flex flex-row justify-between text-right">
-      <span className="underline max-w-[40%]">{props.title}:</span>
-      <span className="max-w-[60%] text-balance">{props.description}</span>
+      <span className="underline max-w-[50%]">{props.title}:</span>
+      <span className="max-w-[50%] text-balance">{props.description}</span>
     </div>
   );
 }
@@ -61,7 +61,7 @@ function Links() {
 export default function App() {
   return (
     <div className="h-full w-full bg-slate-100 flex flex-col items-center justify-center gap-y-3">
-      <InfoCard className="max-w-[30%] sm:max-w-[50%]" />
+      <InfoCard className="max-w-[50rem]" />
       <Links />
     </div>
   );
