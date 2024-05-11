@@ -26,7 +26,7 @@ function InfoCard({ className, ...props }: React.HTMLProps<HTMLDivElement>) {
       />
       <InfoCardRow
         title="likes"
-        description="system design, ci/cd workflows, testing, documentating, open source"
+        description="system design, ci/cd workflows, testing, documenting, open source"
       />
       <InfoCardRow title="dislikes" description="creating personal websites" />
       <InfoCardRow
