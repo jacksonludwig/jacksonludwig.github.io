@@ -22,7 +22,7 @@ function InfoCard({ className, ...props }: React.HTMLProps<HTMLDivElement>) {
       <InfoCardRow title="name" description="jackson ludwig" />
       <InfoCardRow
         title="experience"
-        description="Green Action Studio (team lead + full-stack software engineer), theCoderSchool (programming teacher)"
+        description="Lynkwell (team lead + full-stack software engineer), theCoderSchool (programming teacher)"
       />
       <InfoCardRow
         title="likes"
