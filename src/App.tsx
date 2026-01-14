@@ -14,7 +14,7 @@ function InfoCard({ className, ...props }: React.HTMLProps<HTMLDivElement>) {
   return (
     <section
       className={
-        "overflow-auto rounded-md border shadow-sm flex flex-col py-2 px-3 bg-slate-50 text-slate-700 gap-y-3 " +
+        "overflow-auto rounded-md border border-solid border-slate-200 shadow-sm flex flex-col py-2 px-3 bg-slate-50 text-slate-700 gap-y-3 " +
         className
       }
       {...props}

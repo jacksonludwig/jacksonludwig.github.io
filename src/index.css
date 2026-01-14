@@ -1,7 +1,9 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "JetBrains Mono";
+}
+
 #root {
   height: 100vh;
 }
-
-@tailwind base;
-@tailwind components;
-@tailwind utilities;
