@@ -1,5 +1,6 @@
 import GithubIcon from "./assets/GithubIcon";
 import LinkedinIcon from "./assets/LinkedInicon";
+import Gallery from "./components/Gallery";
 
 function InfoCardRow(props: { title: string; description: string }) {
   return (
@@ -60,9 +61,14 @@ function Links() {
 
 export default function App() {
   return (
-    <div className="h-full w-full bg-slate-100 flex flex-col items-center justify-center gap-y-3">
-      <InfoCard className="max-w-[50rem]" />
-      <Links />
+    <div className="h-screen w-full overflow-y-auto snap-y snap-mandatory bg-slate-100">
+      <div className="h-screen flex flex-col items-center justify-center gap-y-3 px-4 snap-start">
+        <InfoCard className="max-w-[50rem]" />
+        <Links />
+      </div>
+      <div className="h-screen flex items-center justify-center px-4 snap-start">
+        <Gallery />
+      </div>
     </div>
   );
 }
